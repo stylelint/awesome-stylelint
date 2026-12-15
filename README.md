@@ -80,6 +80,7 @@ A list of awesome Stylelint configs, plugins, integrations etc.
 - [stylelint-checkstyle-formatter](https://www.npmjs.com/package/stylelint-checkstyle-formatter) - Output Checkstyle XML reports.
 - [stylelint-codeframe-formatter](https://www.npmjs.com/package/stylelint-codeframe-formatter) - Output codeframe errors and warnings.
 - [stylelint-formatter-gitlab-code-quality-report](https://www.npmjs.com/package/stylelint-formatter-gitlab-code-quality-report) - Output errors and warnings as a GitLab Code Quality report (artifact).
+- [stylelint-formatter-nodecode](https://www.npmjs.com/package/stylelint-formatter-nodecode) - Output one line per problem with file, line and column, for AI coding agents.
 - [stylelint-formatter-pretty](https://www.npmjs.com/package/stylelint-formatter-pretty) - A pretty formatter for terminals.
 
 ## Plugins
